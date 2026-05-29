@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Career Recommender</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 60px auto; background: #f4f4f4; }
+    h1   { color: #2c3e50; }
+    input, textarea { width: 100%; padding: 10px; margin: 8px 0 16px; border: 1px solid #ccc; border-radius: 6px; }
+    button { background: #2c3e50; color: white; padding: 12px 24px; border: none; border-radius: 6px; cursor: pointer; font-size: 16px; }
+    button:hover { background: #1a252f; }
+  </style>
+</head>
+<body>
+  <h1>🎯 Intern Career Recommender</h1>
+  <form action="/suggest" method="POST">
+    <label>Your Name</label>
+    <input type="text" name="name" placeholder="e.g. Sara Ahmed" required>
+
+    <label>Your Skills</label>
+    <input type="text" name="skills" placeholder="e.g. Python, Excel, Communication" required>
+
+    <label>Your Interests</label>
+    <textarea name="interests" rows="3" placeholder="e.g. I love data, solving problems, working with people" required></textarea>
+
+    <button type="submit">Get Career Suggestions →</button>
+  </form>
+  <br>
+  <a href="/progress">📊 View Progress History</a>
+</body>
+</html>

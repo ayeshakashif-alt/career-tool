@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Progress History</title>
+  <style>
+    body  { font-family: Arial, sans-serif; max-width: 900px; margin: 60px auto; background: #f4f4f4; }
+    h1    { color: #2c3e50; }
+    table { width: 100%; border-collapse: collapse; background: white; }
+    th,td { padding: 12px; border: 1px solid #ddd; text-align: left; font-size: 14px; }
+    th    { background: #2c3e50; color: white; }
+    tr:hover { background: #f0f0f0; }
+    a     { color: #2c3e50; display: inline-block; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <h1>📊 Progress History</h1>
+  <a href="/">← Back to Home</a>
+  {% if records %}
+  <table>
+    <tr>
+      <th>Date</th><th>Name</th><th>Skills</th><th>Interests</th><th>Suggestion Preview</th>
+    </tr>
+    {% for r in records %}
+    <tr>
+      <td>{{ r.date }}</td>
+      <td>{{ r.name }}</td>
+      <td>{{ r.skills }}</td>
+      <td>{{ r.interests }}</td>
+      <td>{{ r.suggestion }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% else %}
+    <p>No records yet. Submit a profile first!</p>
+  {% endif %}
+</body>
+</html>
